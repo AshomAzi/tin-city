@@ -137,11 +137,3 @@ document.querySelector("#inquiry-form").addEventListener("submit", (event) => {
   if (!form.reportValidity()) return;
   window.location.href = "coming-soon.html";
 });
-
-document.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", (event) => {
-    if (link.classList.contains("brand") || link.classList.contains("footer-back-top")) return;
-    event.preventDefault();
-    window.location.href = "coming-soon.html";
-  });
-});
